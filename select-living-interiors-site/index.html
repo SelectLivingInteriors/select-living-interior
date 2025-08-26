@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Select Living Interiors — Stylish interiors that feel like home</title>
+  <meta name="description" content="Select Living Interiors creates stylish, warm, and timeless spaces. Interior design, staging, renovation guidance, and custom styling." />
+  <meta property="og:title" content="Select Living Interiors" />
+  <meta property="og:description" content="Stylish interiors that feel like home." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="hero.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --accent: #c7b7a6; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(0,0,0,.12); }
+    .nav-backdrop { backdrop-filter: saturate(160%) blur(8px); }
+    .container-pad { padding-left: clamp(1rem, 5vw, 3rem); padding-right: clamp(1rem, 5vw, 3rem); }
+    /* Project tile hover */
+    .tile:hover img { transform: scale(1.04); }
+    .tile img { transition: transform 600ms cubic-bezier(.2,.7,.2,1); }
+    /* Simple fade animation */
+    .fade-in { animation: fadeIn 1s ease both; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px);} to { opacity: 1; transform: none; } }
+    /* Highlight active section in nav */
+    .active-link { color: black; }
+    /* Button styles */
+    .btn-primary { background: black; color: white; }
+    .btn-primary:hover { opacity: .9; }
+    .btn-outline { border: 1px solid #d1d5db; }
+  </style>
+</head>
+<body class="text-zinc-800">
+  <!-- NAV -->
+  <header class="fixed top-0 inset-x-0 z-50">
+    <nav class="container-pad mx-auto">
+      <div class="flex items-center justify-between py-4 lg:py-5 rounded-b-2xl nav-backdrop bg-white/70">
+        <a href="#" class="text-xs tracking-[0.3em] uppercase font-medium ml-3">Select Living Interiors</a>
+        <button id="menuBtn" class="lg:hidden mr-3 p-2 rounded-md btn-outline" aria-label="Open menu">☰</button>
+        <ul id="navList" class="hidden lg:flex items-center gap-8 mr-3 text-sm">
+          <li><a href="#services" class="hover:underline">Services</a></li>
+          <li><a href="#projects" class="hover:underline">Projects</a></li>
+          <li><a href="#about" class="hover:underline">About</a></li>
+          <li><a href="#contact" class="rounded-full px-4 py-2 btn-primary">Free consultation</a></li>
+        </ul>
+      </div>
+      <!-- mobile dropdown -->
+      <div id="mobileMenu" class="hidden lg:hidden bg-white/95 nav-backdrop rounded-2xl mt-2 shadow-soft">
+        <ul class="p-4 space-y-2 text-sm">
+          <li><a href="#services" class="block py-2">Services</a></li>
+          <li><a href="#projects" class="block py-2">Projects</a></li>
+          <li><a href="#about" class="block py-2">About</a></li>
+          <li><a href="#contact" class="block py-2 font-medium">Free consultation</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="relative min-h-[92svh] grid place-items-center">
+    <img src="hero.jpg" alt="Minimal bedroom with soft fabrics and elegant styling" class="absolute inset-0 h-full w-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-tr from-black/50 via-black/20 to-transparent"></div>
+    <div class="relative container-pad mx-auto max-w-6xl">
+      <h1 class="text-white font-semibold leading-tight fade-in" style="font-size: clamp(2.4rem, 6vw, 5rem)">
+        Stylish interiors<br class="hidden sm:block"> that feel like home
+      </h1>
+      <p class="text-zinc-200 mt-6 max-w-xl fade-in" style="animation-delay: .1s">
+        We design calm, timeless spaces that balance functionality with warmth—made for real life and beautiful living.
+      </p>
+      <div class="mt-8 fade-in" style="animation-delay: .2s">
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-full px-6 py-3 btn-primary text-sm font-medium shadow-soft">Free consultation →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / TAGS -->
+  <section class="container-pad mx-auto max-w-6xl py-12 sm:py-16">
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs uppercase tracking-wide text-zinc-500">
+      <div class="border rounded-xl p-4 text-center">Residential</div>
+      <div class="border rounded-xl p-4 text-center">Staging</div>
+      <div class="border rounded-xl p-4 text-center">Renovation</div>
+      <div class="border rounded-xl p-4 text-center">Styling</div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="container-pad mx-auto max-w-6xl py-16 sm:py-24">
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-semibold">Our Services</h2>
+        <p class="mt-4 text-zinc-600">
+          From full-home renovations to elegant styling, our services are designed to make your space feel effortless and refined.
+        </p>
+        <div class="mt-8 grid sm:grid-cols-2 gap-6">
+          <div class="p-6 border rounded-2xl hover:shadow-soft transition">
+            <h3 class="font-medium">Interior Design</h3>
+            <ul class="mt-3 space-y-2 text-sm text-zinc-600 list-disc list-inside">
+              <li>Concept to completion</li>
+              <li>Space planning & materials</li>
+              <li>Procurement & installation</li>
+            </ul>
+          </div>
+          <div class="p-6 border rounded-2xl hover:shadow-soft transition">
+            <h3 class="font-medium">Real Estate Staging</h3>
+            <ul class="mt-3 space-y-2 text-sm text-zinc-600 list-disc list-inside">
+              <li>Ready-to-sell presentation</li>
+              <li>Furniture & accessories</li>
+              <li>Photography-ready styling</li>
+            </ul>
+          </div>
+          <div class="p-6 border rounded-2xl hover:shadow-soft transition">
+            <h3 class="font-medium">Renovation Guidance</h3>
+            <ul class="mt-3 space-y-2 text-sm text-zinc-600 list-disc list-inside">
+              <li>Material & layout advice</li>
+              <li>Vendor & contractor support</li>
+              <li>Budget & timeline steering</li>
+            </ul>
+          </div>
+          <div class="p-6 border rounded-2xl hover:shadow-soft transition">
+            <h3 class="font-medium">Custom Styling</h3>
+            <ul class="mt-3 space-y-2 text-sm text-zinc-600 list-disc list-inside">
+              <li>Art, textiles & lighting</li>
+              <li>Bespoke furniture sourcing</li>
+              <li>Final on-site styling</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="md:pl-6">
+        <div class="rounded-3xl overflow-hidden shadow-soft">
+          <img src="hero.jpg" alt="Elegant interior detail" class="w-full h-80 object-cover" />
+        </div>
+        <div class="mt-6 text-sm text-zinc-600">
+          Every project starts with a conversation. Tell us about your goals, timeline, and style—then we’ll craft a tailored plan.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="bg-zinc-50">
+    <div class="container-pad mx-auto max-w-6xl py-16 sm:py-24">
+      <div class="flex items-end justify-between">
+        <h2 class="text-3xl sm:text-4xl font-semibold">Projects</h2>
+        <a href="#contact" class="hidden sm:inline-block text-sm underline">Start your project →</a>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Six project tiles as placeholders -->
+        <a class="tile group relative overflow-hidden rounded-3xl shadow-soft">
+          <img src="hero.jpg" alt="Project — Calm Bedroom" class="h-64 w-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/0"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <div class="font-medium">Calm Bedroom</div>
+            <div class="text-xs opacity-90">Residential</div>
+          </div>
+        </a>
+        <a class="tile group relative overflow-hidden rounded-3xl shadow-soft">
+          <img src="hero.jpg" alt="Project — City Apartment" class="h-64 w-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/0"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <div class="font-medium">City Apartment</div>
+            <div class="text-xs opacity-90">Renovation</div>
+          </div>
+        </a>
+        <a class="tile group relative overflow-hidden rounded-3xl shadow-soft">
+          <img src="hero.jpg" alt="Project — Modern Minimal" class="h-64 w-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/0"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <div class="font-medium">Modern Minimal</div>
+            <div class="text-xs opacity-90">Styling</div>
+          </div>
+        </a>
+        <a class="tile group relative overflow-hidden rounded-3xl shadow-soft">
+          <img src="hero.jpg" alt="Project — Coastal Light" class="h-64 w-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/0"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <div class="font-medium">Coastal Light</div>
+            <div class="text-xs opacity-90">Residential</div>
+          </div>
+        </a>
+        <a class="tile group relative overflow-hidden rounded-3xl shadow-soft">
+          <img src="hero.jpg" alt="Project — Boutique Staging" class="h-64 w-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/0"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <div class="font-medium">Boutique Staging</div>
+            <div class="text-xs opacity-90">Staging</div>
+          </div>
+        </a>
+        <a class="tile group relative overflow-hidden rounded-3xl shadow-soft">
+          <img src="hero.jpg" alt="Project — Refined Living" class="h-64 w-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/0"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <div class="font-medium">Refined Living</div>
+            <div class="text-xs opacity-90">Residential</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="container-pad mx-auto max-w-5xl py-16 sm:py-24">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-semibold">Design with a personal touch</h2>
+        <p class="mt-4 text-zinc-600">
+          Select Living Interiors crafts spaces that are serene, considered, and deeply livable. We focus on natural materials,
+          layered textures, and thoughtful details—creating interiors that stand the test of time.
+        </p>
+        <p class="mt-4 text-zinc-600">
+          Based on your goals and lifestyle, we deliver a clear, guided process—so you enjoy the journey as much as the result.
+        </p>
+      </div>
+      <div class="rounded-3xl overflow-hidden border">
+        <img src="hero.jpg" alt="Studio aesthetic" class="h-80 w-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section id="instagram" class="bg-zinc-50">
+    <div class="container-pad mx-auto max-w-6xl py-16 sm:py-24">
+      <div class="flex items-end justify-between">
+        <h2 class="text-3xl sm:text-4xl font-semibold">Follow our design journey</h2>
+        <a href="https://www.instagram.com/" target="_blank" class="hidden sm:inline-block text-sm underline">Open Instagram ↗</a>
+      </div>
+      <p class="mt-4 text-zinc-600 max-w-2xl">Connect Instagram here later (e.g., SnapWidget/LightWidget). For now, preview our aesthetic below.</p>
+      <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+        <!-- Placeholders using the hero image for consistent aesthetic -->
+        <!-- Replace src with real Instagram CDN images or an embed -->
+        <img src="hero.jpg" alt="Instagram preview 1" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 2" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 3" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 4" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 5" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 6" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 7" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 8" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 9" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 10" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 11" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+<img src="hero.jpg" alt="Instagram preview 12" class="aspect-square w-full object-cover rounded-xl shadow-soft" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + CONTACT -->
+  <section id="contact" class="container-pad mx-auto max-w-5xl py-16 sm:py-24">
+    <div class="grid md:grid-cols-2 gap-12">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-semibold">Ready to transform your space?</h2>
+        <p class="mt-4 text-zinc-600">Book a free consultation and tell us about your project. We’ll reply within 24 hours.</p>
+        <div class="mt-6 text-sm text-zinc-600 space-y-1">
+          <div>Email: <a class="underline" href="mailto:hello@selectlivinginteriors.com">hello@selectlivinginteriors.com</a></div>
+          <div>Instagram: <a class="underline" href="https://www.instagram.com/" target="_blank">@selectlivinginteriors</a></div>
+        </div>
+      </div>
+      <form id="contactForm" class="p-6 border rounded-3xl shadow-soft bg-white">
+        <div class="grid gap-4">
+          <div>
+            <label class="block text-sm mb-1">Name</label>
+            <input type="text" name="name" class="w-full border rounded-xl p-3" required />
+          </div>
+          <div>
+            <label class="block text-sm mb-1">Email</label>
+            <input type="email" name="email" class="w-full border rounded-xl p-3" required />
+          </div>
+          <div>
+            <label class="block text-sm mb-1">Phone (optional)</label>
+            <input type="text" name="phone" class="w-full border rounded-xl p-3" />
+          </div>
+          <div>
+            <label class="block text-sm mb-1">Message</label>
+            <textarea name="message" rows="4" class="w-full border rounded-xl p-3" placeholder="Tell us about your space, style, and timeline..." required></textarea>
+          </div>
+          <button type="submit" class="rounded-full px-6 py-3 btn-primary text-sm font-medium">Send request</button>
+          <p class="text-xs text-zinc-500">By sending, you agree to be contacted about your project.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t">
+    <div class="container-pad mx-auto max-w-6xl py-10 text-sm flex flex-col sm:flex-row gap-4 items-center justify-between">
+      <div class="text-xs tracking-[0.3em] uppercase">Select Living Interiors</div>
+      <div class="text-zinc-500">© <span id="year"></span> Select Living Interiors. All rights reserved.</div>
+      <div class="flex items-center gap-4 text-zinc-500">
+        <a href="#services" class="hover:underline">Services</a>
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#about" class="hover:underline">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // active year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const navList = document.getElementById('navList');
+    if (menuBtn) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    // highlight active nav links on scroll
+    const sections = ['services', 'projects', 'about', 'contact'];
+    const links = {};
+    document.querySelectorAll('a[href^="#"]').forEach(a => { links[a.getAttribute('href').slice(1)] = a; });
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        const id = entry.target.id;
+        if (sections.includes(id)) {
+          const link = document.querySelectorAll('a[href="#' + id + '"]');
+          link.forEach(l => {
+            if (entry.isIntersecting) l.classList.add('active-link');
+            else l.classList.remove('active-link');
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+
+    // Contact form -> open mailto with prefilled content
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const name = data.get('name');
+      const email = data.get('email');
+      const phone = data.get('phone') || '';
+      const message = data.get('message');
+      const body = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nProject details:\n${message}`
+      );
+      window.location.href = `mailto:hello@selectlivinginteriors.com?subject=Free%20Consultation%20Request&body=${body}`;
+    });
+  </script>
+</body>
+</html>
